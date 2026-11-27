@@ -1,6 +1,8 @@
 # <img src="assets/icon-64.png" width="32" height="32" alt=""> Respice for Outlook
 
-*Respice*, Latin for "look back". An Outlook add-in that makes you look once more before a risky email goes out.
+*Respice*, Latin for "look back". A free **Outlook add-in and email checker** that makes you look once more before a risky email goes out: it warns about **external recipients**, **mailing lists**, **too many recipients** and **Reply all**, while you write and when you press Send.
+
+**Website:** [rokvintar.github.io/respice-for-outlook](https://rokvintar.github.io/respice-for-outlook/)
 
 ## 📥 Install
 
